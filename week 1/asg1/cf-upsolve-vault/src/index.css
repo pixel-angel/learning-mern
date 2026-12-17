@@ -1,1 +1,58 @@
 @import "tailwindcss";
+
+:root {
+  --bg: #FDF0DE;
+  --primary-text: #76584D;
+  --secondary-text: #9A8174;
+
+  --filter-inactive: #D0C1AD;
+  --filter-active: #76584D;
+
+  --search-bg: #FFFFFF;
+  --search-border: #D0C1AD;
+
+  --card-bg: #FFFFFF;
+  --form-bg: #F8E8D2;
+
+  --solved-button: #607A68;
+  --delete-button: #A65F52;
+  --form-submit: #76584D;
+
+  --logo: #76584D;
+  --footer-bg: #76584D;
+  --footer-text: #FDF0DE;
+
+  --placeholder: #B5A295;
+  --highlights: #DDB998;
+
+  --circle-stroke: rgba(208, 193, 173, 0.4);
+  --circle-bg: rgba(221, 185, 152, 0.18);
+
+  --button-hover: #594238;
+  --border: #D0C1AD;
+}
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--primary-text);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}

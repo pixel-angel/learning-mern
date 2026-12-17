@@ -1,0 +1,31 @@
+Diagnose Python interpreter and virtual-environment problems
+https://skillnexis.in/learn/python-environments
+
+Python Environment & Debugging
+1. Interpreter
+- Interpreter executes Python code.
+- Different tools may use different Python installations.
+- sys.executable identifies the exact executable.
+- sys.version displays Python version.
+2. Pip
+- pip installs Python packages.
+- python -m pip invokes pip through a specific interpreter.
+- python -m pip --version checks pip location.
+- Prefer python -m pip install package.
+3. Virtual Environment
+- Isolated environment for project dependencies.
+- Create: python -m venv .venv
+- Activate (PowerShell): .venv\Scripts\Activate.ps1
+- Prevents dependency conflicts between projects.
+- Never commit .venv to GitHub.
+4. Common Import Errors
+- ModuleNotFoundError: Package missing, wrong interpreter or wrong import name.
+- Partially initialized module: May indicate circular imports or module shadowing.
+- Native extension errors: May indicate version or architecture incompatibility.
+5. Debugging Workflow
+1. Identify the exact executable.
+2. Check Python version.
+3. Check pip location.
+4. Verify package installation in that interpreter.
+5. Inspect import names and filenames.
+6. Reproduce in a clean virtual environment.

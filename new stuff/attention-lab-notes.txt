@@ -1,0 +1,50 @@
+See what attention actually calculates
+https://skillnexis.in/learn/attention-lab
+
+Now, attention helps answer:
+When processing position B, how much should I consider information from A, B and C?
+That's the central idea!
+
+Think of a search engine.
+- Query (Q): What information am I looking for?
+- Key (K): What information does each position represent, which can be matched against the query?
+- Value (V): What information will I actually retrieve?
+
+Calculating similarity scores
+We compare every query with every key using the dot product.
+
+The formula is:
+Score(Q,K)=qk/rootd
+
+Softmax: Converting scores into weights
+Now we apply Softmax.
+
+Why?
+
+Because we want normalized weights that:
+- Are between 0 and 1.
+- Add up to 1 in each row.
+
+Important: Higher scores generally receive higher attention weights.
+
+5. Causal Masking
+Now comes a very important transformer concept.
+
+Suppose we're generating a sentence:
+
+"I love coding"
+
+When predicting the next word after "I", the model should not already know the future words "love coding".
+
+Otherwise, it would be cheating!
+
+This is why we use a causal mask.7. Weighted Outputs: What happens after attention?
+This is the final step!
+
+We take the attention weights and multiply them with the Value vectors.
+
+Formula:
+\[
+Output=AttentionWeightsn x V
+\]
+

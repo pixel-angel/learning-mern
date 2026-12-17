@@ -1,0 +1,24 @@
+Explore Python’s standard library
+https://skillnexis.in/learn/python-libraries
+
+Python Libraries & Data Handling
+1. Built-in Libraries
+- collections.Counter → Counts frequency of elements.
+- json → Handles JSON serialization and deserialization.
+- statistics → Provides mean, median, mode, etc.
+- Built-in libraries don't require pip install.
+2. JSON Parsing
+- json.loads() → JSON string to Python object.
+- json.dumps() → Python object to JSON string.
+- Valid JSON can produce a dictionary, list, string, number, etc.
+- Parsing checks syntax, not expected structure.
+- Use isinstance() to validate data types.
+- Use try-except to handle JSONDecodeError.
+- Never use eval() for JSON parsing.
+3. Statistics
+- Mean = Sum / Number of observations.
+- Median = Middle value after sorting.
+- Outlier = An observation significantly different from others.
+- Mean is sensitive to outliers.
+- Median is resistant to outliers.
+- Never remove outliers without evidence or justification.

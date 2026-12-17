@@ -1,0 +1,9 @@
+Separate code from untrusted data
+https://skillnexis.in/learn/security-boundaries
+
+The problem is that the database cannot distinguish which parts were intended as user data and which parts are SQL instructions.
+
+That's the vulnerability we're trying to prevent.
+
+The solution: Parameterized queries
+Instead of inserting the user's input directly into the SQL string, we use a placeholder.

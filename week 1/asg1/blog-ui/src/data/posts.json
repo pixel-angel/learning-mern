@@ -1,0 +1,99 @@
+
+[
+  {
+    "id": 1,
+    "title": "The art of noticing little things",
+    "excerpt": "Sometimes the most beautiful stories are hiding in the smallest details of everyday life.",
+    "category": "ART",
+    "author": "Alisha Singh",
+    "date": "20 Dec 2026",
+    "readTime": "5 min",
+    "image": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900",
+    "content": [
+      "Attention is a quiet kind of generosity. When we pause long enough to notice the light moving across a wall or the uneven shape of a leaf, an ordinary moment becomes something we can actually remember.",
+      "The practice does not require a perfect morning or a long walk in the countryside. It can begin on a familiar street: look up at a window you have passed a hundred times, listen for the layers of sound, and let your eyes rest on one small detail.",
+      "Artists have always understood that looking is different from seeing. A sketch, a photograph, or a few lines in a notebook can hold a fleeting impression still long enough for us to understand why it mattered.",
+      "Small observations do not make life smaller. They return us to the scale of the present, where a cup warming your hands or a friend's laugh can be enough. The more often we pay attention, the more there is to find."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Why less is becoming more",
+    "excerpt": "Exploring the quiet beauty of minimalism and its growing influence on modern design.",
+    "category": "DESIGN",
+    "author": "Maya Kapoor",
+    "date": "18 Dec 2026",
+    "readTime": "4 min",
+    "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=900",
+    "content": [
+      "Minimalism is often mistaken for an empty room or a strict palette. At its best, it is a way of deciding what deserves space, then letting those choices speak without competing for attention.",
+      "A thoughtful room can still feel warm. Natural materials, a favorite chair, and the objects we use every day bring character to a space. The goal is not to own as little as possible, but to make what we keep feel considered.",
+      "The same idea works beyond interiors. In a digital product, a clear next step is more useful than a screen crowded with choices. In a wardrobe, a few pieces that fit well can make getting dressed feel easier and more personal.",
+      "Less becomes more when it gives something room to matter. Before removing anything, ask what you want the space to make possible: rest, focus, conversation, or play. A good edit begins with that intention."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "A city full of stories",
+    "excerpt": "Every street, every window and every stranger has a story waiting to be discovered.",
+    "category": "CULTURE",
+    "author": "Rhea Sharma",
+    "date": "15 Dec 2026",
+    "readTime": "7 min",
+    "image": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900",
+    "content": [
+      "A city is never only a collection of streets. It is also a collection of small routines: the shopkeeper lifting a shutter, the same dog waiting at the corner, and the bus that arrives just as the rain begins.",
+      "Look closely at one block and its history starts to show. A new cafe may occupy an old tailor's shop; a patch of mismatched brick can mark a doorway that disappeared years ago. The built environment keeps traces of the lives that shaped it.",
+      "The people passing through add another layer. A short conversation in a queue or a musician playing beneath an overpass can change how a place feels, even if only for a few minutes. These moments make a city feel shared rather than simply occupied.",
+      "You do not need a map to explore. Take a different route home, sit on a public bench, and notice what changes with the hour. Every city has stories hiding in plain sight, waiting for someone to slow down and listen."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Finding inspiration offline",
+    "excerpt": "What happens when we put our screens away and reconnect with the world around us?",
+    "category": "LIFESTYLE",
+    "author": "Alisha Singh",
+    "date": "12 Dec 2026",
+    "readTime": "6 min",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900",
+    "content": [
+      "Inspiration is not always waiting at the bottom of a feed. Sometimes it appears when we leave the phone in another room and give our attention back to the world right in front of us.",
+      "Without a screen filling every pause, small details return: the rhythm of a walk, the way a market arranges its colors, or a thought that has been waiting for a quiet moment to finish. Boredom can be a useful doorway into curiosity.",
+      "Going offline does not have to mean rejecting technology. Try making one pocket of the day screen-free: the first cup of tea, a short walk, or the last half-hour before bed. A notebook can catch ideas without inviting a dozen other distractions.",
+      "Creative work needs both input and room to make sense of it. By stepping away from constant updates, we give experiences time to settle into something personal. The next good idea may come from looking up."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "The beauty of imperfect art",
+    "excerpt": "A celebration of messy sketches, unfinished ideas and the freedom to experiment.",
+    "category": "ART",
+    "author": "Maya Kapoor",
+    "date": "10 Dec 2026",
+    "readTime": "5 min",
+    "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900",
+    "content": [
+      "A smudged line can be more revealing than a perfect one. It shows where a hand hesitated, changed direction, or discovered something the plan had not anticipated. Imperfection is often evidence that a person was really there.",
+      "Early drafts are useful because they make room for surprise. A rough sketch lets an idea move before judgment closes in; an unfinished melody gives its maker somewhere to go next. The work becomes stronger through experiments, not by avoiding them.",
+      "We are surrounded by polished outcomes, but the process is where most learning happens. Keeping a page of failed color studies or a folder of awkward first attempts helps us see progress that a finished piece cannot show.",
+      "Making imperfect art is not an excuse to stop caring. It is an invitation to care about curiosity as much as control. Leave a little room for the unexpected, and the work may become more honest than the original plan."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Designing for a slower world",
+    "excerpt": "Can thoughtful design help us create spaces that encourage us to slow down?",
+    "category": "DESIGN",
+    "author": "Rhea Sharma",
+    "date": "08 Dec 2026",
+    "readTime": "8 min",
+    "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900",
+    "content": [
+      "Slowness is not the opposite of progress. It is a chance to notice whether the spaces and tools around us are helping us live well, or simply encouraging us to move from one task to the next without a pause.",
+      "A slower environment can start with modest decisions: a place to sit near a window, a path that feels comfortable to walk, or a room with fewer interruptions. These details change how a day unfolds without demanding a dramatic redesign.",
+      "Good design respects the pace of the people who use it. A clear sign reduces the stress of finding a place; a well-placed bench makes a public route more welcoming. Small acts of care can make time feel less hurried.",
+      "Designing for a slower world does not mean making everything inefficient. It means choosing where speed helps and where it gets in the way. When we build in moments to pause, we make space for better attention, easier connection, and decisions made with care."
+    ]
+  }
+]
